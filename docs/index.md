@@ -41,6 +41,9 @@ Plugin: Gregius Optimizer v1.5.0 — SEO, AEO, SMO, and LLMO editor extensions
 - [lifecycle/srs.md](lifecycle/srs.md) — Requirements for activation, deactivation, and uninstall data retention
 - [lifecycle/architecture.md](lifecycle/architecture.md) — Architecture for plugin lifecycle and uninstall data retention
 - [lifecycle/developer-documentation.md](lifecycle/developer-documentation.md) — API reference for lifecycle hooks, the retention REST endpoint, and the uninstall handler
+- [abilities/srs.md](abilities/srs.md) — Reference requirements for the Abilities API surface (read / preview / write / reset / post-seo)
+- [abilities/architecture.md](abilities/architecture.md) — Architecture for ability registration, delegation, reset, and permission normalization
+- [abilities/developer-documentation.md](abilities/developer-documentation.md) — API reference for the 21 gregius-optimizer abilities, schemas, and permission gates
 
 ## Convention
 
