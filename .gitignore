@@ -41,3 +41,6 @@ docs/*/public-documentation.html
 .opencode/
 build/zip/
 build/svn/
+
+# Playwright MCP capture artifacts
+.playwright-mcp/
